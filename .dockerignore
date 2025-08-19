@@ -1,0 +1,7 @@
+Dockerfile
+.dockerignore
+node_modules
+.nuxt
+.git
+.gitignore
+README.md
