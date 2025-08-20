@@ -1,0 +1,18 @@
+<template>
+	<div>
+		<h1>{{ name }}</h1>
+		<ul>
+			<li v-for="p in products" :key="p.id">
+				<NuxtLink :to="p.full_path">{{ p.name }}</NuxtLink>
+			</li>
+		</ul>
+	</div>
+</template>
+
+<script setup lang="ts">
+defineProps({
+	id: Number,
+	name: String,
+	products: Array,
+});
+</script>
