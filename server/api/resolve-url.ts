@@ -8,6 +8,7 @@ export default defineEventHandler(async (event) => {
 
 	// 1. Проверяем продукты
 	const product = products.find((p) => p.full_path === path);
+	console.log("product");
 	if (product) {
 		return {
 			type: "product",
@@ -18,6 +19,7 @@ export default defineEventHandler(async (event) => {
 
 	// 2. Проверяем категории
 	const category = categories.find((c) => c.full_path === path);
+	console.log("category");
 	if (category) {
 		return {
 			type: "category",

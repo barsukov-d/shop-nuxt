@@ -6,6 +6,8 @@
 				<NuxtLink :to="p.full_path">{{ p.name }}</NuxtLink>
 			</li>
 		</ul>
+
+		<NuxtLink to="/about">About</NuxtLink>
 	</div>
 </template>
 

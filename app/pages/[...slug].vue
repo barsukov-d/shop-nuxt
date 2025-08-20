@@ -5,6 +5,8 @@ import CategoryPage from "~/components/templates/CategoryPage.vue";
 const route = useRoute();
 const fullPath = "/" + (route.params.slug || []).join("/");
 
+console.log(fullPath, "fullPath");
+
 // Запрашиваем API
 const { data, error } = await useFetch("/api/resolve-url", {
 	query: { path: fullPath },

@@ -3,6 +3,8 @@
 		<h1>{{ name }}</h1>
 		<p>{{ description }}</p>
 		<strong>{{ price }} $</strong>
+
+		<NuxtLink to="/about">About</NuxtLink>
 	</div>
 </template>
 
