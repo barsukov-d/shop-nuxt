@@ -10,9 +10,11 @@
 </template>
 
 <script setup lang="ts">
+import type { Product } from "~/types";
+
 defineProps({
 	id: Number,
 	name: String,
-	products: Array,
+	products: Array<Product>,
 });
 </script>

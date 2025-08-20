@@ -3,6 +3,7 @@ import { defineEventHandler, getQuery } from "h3";
 import { products, categories } from "../mock/db";
 
 export default defineEventHandler(async (event) => {
+	console.log("resolve-url");
 	const { path } = getQuery(event) as { path: string };
 
 	// 1. Проверяем продукты
