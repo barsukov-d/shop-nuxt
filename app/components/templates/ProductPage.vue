@@ -1,3 +1,12 @@
+<script setup lang="ts">
+defineProps<{
+	id: number;
+	name: string;
+	description: string;
+	price: number;
+}>();
+</script>
+
 <template>
 	<div>
 		<h1>{{ name }}</h1>
@@ -7,12 +16,3 @@
 		<NuxtLink to="/about">About</NuxtLink>
 	</div>
 </template>
-
-<script setup lang="ts">
-defineProps({
-	id: Number,
-	name: String,
-	description: String,
-	price: Number,
-});
-</script>

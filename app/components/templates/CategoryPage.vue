@@ -1,3 +1,13 @@
+<script setup lang="ts">
+import type { Product } from "~/types";
+
+defineProps<{
+	id: number;
+	name: string;
+	products: Product[];
+}>();
+</script>
+
 <template>
 	<div>
 		<h1>{{ name }}</h1>
@@ -10,13 +20,3 @@
 		<NuxtLink to="/about">About</NuxtLink>
 	</div>
 </template>
-
-<script setup lang="ts">
-import type { Product } from "~/types";
-
-defineProps({
-	id: Number,
-	name: String,
-	products: Array<Product>,
-});
-</script>
