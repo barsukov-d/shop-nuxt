@@ -3,12 +3,11 @@ import { defineEventHandler, getQuery } from "h3";
 import { products, categories } from "../mock/db";
 
 export default defineEventHandler(async (event) => {
-	console.log("resolve-url");
 	const { path } = getQuery(event) as { path: string };
 
 	// 1. Проверяем продукты
 	const product = products.find((p) => p.full_path === path);
-	console.log("product");
+
 	if (product) {
 		return {
 			type: "product",
@@ -19,7 +18,7 @@ export default defineEventHandler(async (event) => {
 
 	// 2. Проверяем категории
 	const category = categories.find((c) => c.full_path === path);
-	console.log("category");
+
 	if (category) {
 		return {
 			type: "category",

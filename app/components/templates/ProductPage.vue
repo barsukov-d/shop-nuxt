@@ -14,5 +14,7 @@ defineProps<{
 		<strong>{{ price }} $</strong>
 
 		<NuxtLink to="/about">About</NuxtLink>
+
+		<NuxtLink to="/electronics/phones">Category</NuxtLink>
 	</div>
 </template>
